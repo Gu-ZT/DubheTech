@@ -14,16 +14,16 @@ public class TeslaTowerSettings : DefModExtension
     public int chargeRadius = 16;
 
     /// <summary>两次攻击之间的最短间隔（tick）。</summary>
-    public int cooldownTicks = 150;
+    public int cooldownTicks = 300;
 
     /// <summary>冷却就绪后重新扫描目标的间隔（tick）。</summary>
     public int scanIntervalTicks = 25;
 
     /// <summary>无充能时单次闪电的基础伤害。</summary>
-    public float baseDamage = 15f;
+    public float baseDamage = 10f;
 
     /// <summary>每级充能额外增加的伤害。</summary>
-    public float damagePerCharge = 5f;
+    public float damagePerCharge = 2f;
 
     /// <summary>塔头放电点高出放置格中心的高度（格）。</summary>
     public float headHeight = 1.25f;

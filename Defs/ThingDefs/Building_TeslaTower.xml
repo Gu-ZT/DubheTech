@@ -14,18 +14,20 @@
 			<drawOffset>(0,0,0.5)</drawOffset>
 		</graphicData>
 		<costList>
-			<DubheTech_MagnetoCore>2</DubheTech_MagnetoCore>
-			<Steel>40</Steel>
-			<ComponentIndustrial>4</ComponentIndustrial>
+			<DubheTech_MagnetoCore>4</DubheTech_MagnetoCore>
+			<Steel>80</Steel>
+			<Plasteel>20</Plasteel>
+			<ComponentIndustrial>6</ComponentIndustrial>
+			<ComponentSpacer>1</ComponentSpacer>
 		</costList>
 		<!-- 塔身贴图向上伸出数格，需压过同层树木与更高层的地面物品（Item 层），同时保持在站立小人（Pawn 层）之下 -->
 		<altitudeLayer>Projectile</altitudeLayer>
 		<designationCategory>Security</designationCategory>
 		<researchPrerequisites>
-			<li>DubheTech_Base</li>
+			<li>DubheTech_TeslaTower</li>
 		</researchPrerequisites>
 		<statBases>
-			<WorkToBuild>1500</WorkToBuild>
+			<WorkToBuild>3000</WorkToBuild>
 			<MaxHitPoints>250</MaxHitPoints>
 			<Flammability>0</Flammability>
 		</statBases>
@@ -39,16 +41,17 @@
 		<comps>
 			<li Class="CompProperties_Power">
 				<compClass>CompPowerTrader</compClass>
-				<basePowerConsumption>400</basePowerConsumption>
+				<basePowerConsumption>1500</basePowerConsumption>
 			</li>
+			<li Class="CompProperties_Flickable" />
 		</comps>
 		<modExtensions>
 			<li Class="DubheTech.Tesla.TeslaTowerSettings">
 				<attackRange>20</attackRange>
 				<chargeRadius>16</chargeRadius>
-				<cooldownTicks>150</cooldownTicks>
-				<baseDamage>15</baseDamage>
-				<damagePerCharge>5</damagePerCharge>
+				<cooldownTicks>300</cooldownTicks>
+				<baseDamage>10</baseDamage>
+				<damagePerCharge>2</damagePerCharge>
 				<!-- 贴图中发光球体的中心高度，闪电从这里发出 -->
 				<headHeight>1.25</headHeight>
 			</li>

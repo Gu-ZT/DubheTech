@@ -3,15 +3,67 @@
 
 	<ResearchProjectDef>
 		<defName>DubheTech_Base</defName>
-		<label>DubheTech</label>
-		<description>The foundation of DubheTech: taming the sky begins with mastering lightning. Unlocks the lightning rod and transmission poles.</description>
-		<baseCost>1000</baseCost>
-		<!-- 部落开局的派系科技等级为 Neolithic；项目设为同级可避免跨科技等级的双倍成本 -->
-		<techLevel>Neolithic</techLevel>
+		<label>DubheTech fundamentals</label>
+		<description>The foundation of DubheTech: taming the sky begins with mastering lightning. Unlocks the lightning rod.</description>
+		<baseCost>800</baseCost>
+		<techLevel>Industrial</techLevel>
+		<tab>DubheTech</tab>
+		<prerequisites>
+			<li>Electricity</li>
+		</prerequisites>
 		<requiredResearchBuilding>SimpleResearchBench</requiredResearchBuilding>
-		<!-- 与岩石切割、干肉饼同行，该位置在原版节点网格中为空位 -->
-		<researchViewX>2</researchViewX>
-		<researchViewY>1.4</researchViewY>
+		<researchViewX>0.00</researchViewX>
+		<researchViewY>1.50</researchViewY>
+	</ResearchProjectDef>
+
+	<ResearchProjectDef>
+		<defName>DubheTech_MagnetoCore</defName>
+		<label>magneto core</label>
+		<description>Precision assembly of magnets, steel, and industrial components to harness the magnetoelectric effect. Unlocks crafting magneto cores at the machining table.</description>
+		<baseCost>1200</baseCost>
+		<techLevel>Industrial</techLevel>
+		<tab>DubheTech</tab>
+		<prerequisites>
+			<li>DubheTech_Base</li>
+			<li>Machining</li>
+		</prerequisites>
+		<requiredResearchBuilding>SimpleResearchBench</requiredResearchBuilding>
+		<researchViewX>1.50</researchViewX>
+		<researchViewY>1.50</researchViewY>
+	</ResearchProjectDef>
+
+	<ResearchProjectDef>
+		<defName>DubheTech_WirelessPower</defName>
+		<label>wireless power transmission</label>
+		<description>Channel electrical energy across open air between paired magneto cores. Unlocks transmission poles and remote transmission poles.</description>
+		<baseCost>1600</baseCost>
+		<techLevel>Industrial</techLevel>
+		<tab>DubheTech</tab>
+		<prerequisites>
+			<li>DubheTech_MagnetoCore</li>
+		</prerequisites>
+		<requiredResearchBuilding>SimpleResearchBench</requiredResearchBuilding>
+		<researchViewX>3.00</researchViewX>
+		<researchViewY>0.75</researchViewY>
+	</ResearchProjectDef>
+
+	<ResearchProjectDef>
+		<defName>DubheTech_TeslaTower</defName>
+		<label>tesla tower</label>
+		<description>Concentrate massive electrical power into directed high-voltage arcs that intensify when linked across nearby towers. Unlocks the tesla tower.</description>
+		<baseCost>3000</baseCost>
+		<techLevel>Industrial</techLevel>
+		<tab>DubheTech</tab>
+		<prerequisites>
+			<li>DubheTech_MagnetoCore</li>
+			<li>MultiAnalyzer</li>
+		</prerequisites>
+		<requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+		<requiredResearchFacilities>
+			<li>MultiAnalyzer</li>
+		</requiredResearchFacilities>
+		<researchViewX>3.00</researchViewX>
+		<researchViewY>2.25</researchViewY>
 	</ResearchProjectDef>
 
 </Defs>

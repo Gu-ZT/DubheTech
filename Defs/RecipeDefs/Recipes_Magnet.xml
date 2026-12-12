@@ -46,6 +46,7 @@
 		<recipeUsers>
 			<li>TableMachining</li>
 		</recipeUsers>
+		<researchPrerequisite>DubheTech_MagnetoCore</researchPrerequisite>
 		<ingredients>
 			<li>
 				<filter>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+	<ResearchTabDef>
+		<defName>DubheTech</defName>
+		<label>DubheTech</label>
+		<generalTitle>DubheTech research projects</generalTitle>
+		<generalDescription>Harness lightning, the magnetoelectric effect, wireless power grids, and high-voltage arc defenses.</generalDescription>
+	</ResearchTabDef>
+
+</Defs>

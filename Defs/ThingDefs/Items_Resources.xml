@@ -9,9 +9,11 @@
 			<texPath>Things/Item/DubheTech/magnet</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
 		</graphicData>
+		<!-- 与原版金属原料一致：不启用耐久度，避免露天老化或被雷击损毁 -->
+		<useHitPoints>false</useHitPoints>
+		<healthAffectsPrice>false</healthAffectsPrice>
 		<statBases>
 			<MarketValue>1.9</MarketValue>
-			<MaxHitPoints>60</MaxHitPoints>
 			<Flammability>0</Flammability>
 			<Mass>0.6</Mass>
 		</statBases>
